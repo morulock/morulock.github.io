@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="{{ page.lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,10 +22,19 @@
 </head>
 <body>
   <nav>
+    {% if page.lang == "en" %}
+    <a href="/en/">Morulock</a>
+    <a href="/en/privacy.html">Privacy Policy</a>
+    <a href="/en/terms.html">Terms of Service</a>
+    <a href="/en/delete-account.html">Delete account</a>
+    <a href="{{ page.url | remove_first: '/en' }}" lang="ko">한국어</a>
+    {% else %}
     <a href="/">Morulock</a>
     <a href="/privacy.html">개인정보처리방침</a>
     <a href="/terms.html">이용약관</a>
     <a href="/delete-account.html">계정 삭제</a>
+    <a href="{{ page.url | prepend: '/en' }}" lang="en">English</a>
+    {% endif %}
   </nav>
   <main>
 {{ content }}
