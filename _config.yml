@@ -1,0 +1,11 @@
+# GitHub Pages(Jekyll) 설정. 이 폴더(site/)를 morulock.github.io 저장소에 그대로 올린다(README.md).
+title: Morulock
+lang: ko
+markdown: kramdown
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
