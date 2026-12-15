@@ -4,9 +4,9 @@ title: Terms of Service
 
 # Morulock Terms of Service
 
-Effective date: December 13, 2026
+Effective date: December 22, 2026
 
-These terms set out the conditions for using the Morulock app and its server (the "service"), provided by Morulabs ("we", "us"). By signing in to the app, you agree to these terms.
+These terms set out the conditions for using the Morulock app, the desktop browser extension, and their server (the "service"), provided by Morulabs ("we", "us"). By signing in to the app, you agree to these terms.
 
 This is a translation of the [Korean original](/terms.html). If the two versions differ, the Korean version applies, except where the law of the country where you live requires otherwise.
 
@@ -14,6 +14,7 @@ This is a translation of the [Korean original](/terms.html). If the two versions
 
 - Morulock stores your passwords, software licenses, product serial numbers, notes, and attachments ("vault contents"), syncs them between your devices, and lets you share them with other people in shared vaults.
 - Vault contents are encrypted on your device with your master password and then stored on our server. **We can't open your vault contents.**
+- The desktop browser extension (Chrome and Edge) is free. It reads the vault you created in the phone app and fills your sign-ins. You add and edit items in the phone app.
 - The [Privacy Policy](privacy.html) explains how we handle personal information.
 
 ## 2. Master password and recovery key

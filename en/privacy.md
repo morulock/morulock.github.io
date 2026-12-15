@@ -4,9 +4,9 @@ title: Privacy Policy
 
 # Morulock Privacy Policy
 
-Effective date: December 13, 2026
+Effective date: December 22, 2026
 
-Morulabs ("we", "us") handles the personal information of people who use the Morulock app (the "app") in accordance with the Personal Information Protection Act of the Republic of Korea. This policy explains what we handle and why, when we delete it, and who processes it for us.
+Morulabs ("we", "us") handles the personal information of people who use the Morulock app and desktop browser extension (the "extension"; together, the "app") in accordance with the Personal Information Protection Act of the Republic of Korea. This policy explains what we handle and why, when we delete it, and who processes it for us.
 
 This is a translation of the [Korean original](/privacy.html).
 
@@ -94,6 +94,17 @@ We don't receive the information below, but the app exchanges it with other serv
 - **Text and barcode recognition**: License keys, serial numbers, and barcodes you read with the camera are recognized only on your device. Photos aren't sent to a server.
 - **Notifications**: Reminders about warranties ending and subscriptions renewing are scheduled on your device.
 
+### Desktop browser extension (Chrome and Edge)
+
+The extension reads the vault you created on your phone in your desktop browser and fills the account you pick into sign-in fields. When you first open it, it tells you what's described below and asks for your consent. **It doesn't look at any web page until you agree.**
+
+- **Web pages**: The extension looks for sign-in fields on the pages you open, inside your browser. It doesn't store page contents, what you type, or your browsing history, and it doesn't send them to us or anyone else. The address of the current tab is used only to find your accounts for that site and to make sure nothing is filled on a different site.
+- **Filling**: Only the username, password, and verification code of the account you pick are entered in the fields on that page. The site receives what was entered.
+- **What's stored in this browser**: Encrypted vault records, your email address, sign-in method, user identifier, and settings. Your master password isn't stored. The key that opens your vault stays only in browser memory while the vault is open and is removed when the vault locks or the browser closes. Signing out or removing the extension deletes everything it stored.
+- **Clipboard**: To clear a copied password after 30 seconds, the extension checks at that moment whether the same value is still on the clipboard. Clipboard contents aren't stored or sent.
+- The extension communicates only with Google or Apple when you sign in, and with the account server described in section 4.
+- The extension's use of user information complies with the Chrome Web Store User Data Policy, including the Limited Use requirements. It's used only to provide the features described above, and it's never sold or used for advertising.
+
 ## 7. Your rights
 
 You can ask to see, correct, or delete your personal information, or ask us to stop processing it, at any time.
@@ -108,11 +119,11 @@ You can ask to see, correct, or delete your personal information, or ask us to s
 - Your vault is encrypted on your device, and we don't have the keys that open it.
 - All communication is encrypted (HTTPS).
 - Access rules on the server let only you read your account information. Administrator keys and the keys used to connect to the stores are kept only on the server.
-- The app keeps your sign-in session inside the encrypted vault on your device.
+- The app keeps your sign-in session inside the encrypted vault on your device. The extension also encrypts its session before storing it.
 
 ## 9. Cookies and tracking
 
-The app and this website don't use cookies or any other tracking technology.
+The app, the extension, and this website don't use cookies or any other tracking technology.
 
 ## 10. Children under 14
 
