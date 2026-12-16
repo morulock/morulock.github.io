@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Morulock Privacy Policy
 
-Effective date: December 22, 2026
+Effective date: December 23, 2026
 
 Morulabs ("we", "us") handles the personal information of people who use the Morulock app and desktop browser extension (the "extension"; together, the "app") in accordance with the Personal Information Protection Act of the Republic of Korea. This policy explains what we handle and why, when we delete it, and who processes it for us.
 
@@ -29,8 +29,8 @@ This is a translation of the [Korean original](/privacy.html).
 | Encrypted records of vault items and encrypted attachments, their number, size, and time of change, and which device made the change (device identifier) | The app (sync) | To sync your devices, open your vault on a new device, and apply your plan's storage limit. We can't open the contents |
 | (If you subscribe) The store you subscribed through (App Store or Google Play), product, plan, status (active, in a payment grace period, or expired), expiry time, whether it renews automatically, and the subscription identifier and status records from the store | App Store or Google Play | To confirm your plan, provide subscription features, and restore subscriptions |
 | Account token sent to the store (a randomly generated value) | Created automatically | To link a store purchase to your account without sending the store your email address or user ID |
-| (If you use shared vaults) Public keys used for sharing, who owns and belongs to each shared vault, and invite records (when an invite was created, accepted, and confirmed, and a hash of its verification value) | The app | To create shared vaults, invite people, and let them join, and to verify members' keys. Vault names and items are encrypted, so we can't see them |
-| (If you use shared vaults) Encrypted records of the items in a shared vault, and who wrote each record | The app (sync) | To sync between members. Items shared by someone who has left remain as encrypted deletion markers |
+| (If you use shared vaults) Public keys used for sharing, who owns and belongs to each shared vault, the record of ownership transfers, and invite records (when an invite was created, accepted, and confirmed, and a hash of its verification value) | The app | To create shared vaults, invite people, and let them join, and to verify members' keys. Vault names and items are encrypted, so we can't see them |
+| (If you use shared vaults) Encrypted records of the items in a shared vault, and who wrote each record | The app (sync) | To sync between members. Items shared by someone who has left remain as encrypted deletion markers. While you share an item, an encrypted copy is also kept in your own vault so it can be returned to you when sharing ends |
 
 - We don't receive your name, photo, phone number, contacts, payment methods such as card numbers, or the email address of your store account.
 - If you choose "Hide My Email" when you sign in with Apple, we receive the relay address that Apple creates.
@@ -91,6 +91,7 @@ We don't receive the information below, but the app exchanges it with other serv
 - **Breach check** (a Plus feature you can turn off in Settings): The app doesn't send your passwords. It sends only the first 5 characters of a password's hash (SHA-1) to the Have I Been Pwned service. Your password can't be worked out from this value.
 - **Exchange rates** (the Plus subscriptions screen): If you have a subscription priced in a currency other than Korean won, the app downloads the European Central Bank's public reference rates once a day. It sends nothing, and it always downloads the full table so that the currencies you use aren't revealed.
 - **Checking apps that use passkeys** (Android): When you create or use a passkey in an app other than a browser, Morulock downloads a public file (`assetlinks.json`) directly from the site to check that the app really belongs to it. The site can see the IP address and time of this request. No vault contents or account information are sent.
+- **Site icons** (only if you turn them on in Settings): This device connects directly to the sites of your saved accounts, and to the addresses where those sites keep their icons, to download the icons. The sites can see your IP address and the time of the request, and the network you're using can see which sites were contacted. Your usernames, passwords, and account information aren't sent, and we can't see these connections.
 - **Text and barcode recognition**: License keys, serial numbers, and barcodes you read with the camera are recognized only on your device. Photos aren't sent to a server.
 - **Notifications**: Reminders about warranties ending and subscriptions renewing are scheduled on your device.
 
